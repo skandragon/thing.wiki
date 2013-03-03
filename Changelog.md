@@ -1,3 +1,22 @@
+## 2013-03-03
+
+### Tract Coordinator
+
+* Times and locations can now be set on classes.
+* Multiple instances of classes are supported, each with their own time and location.
+
+### Admin
+
+* Administrators can now do anything a tract coordinator can do, including scheduling.
+* Email addresses for "all instructors" and "all tract coordinators" can be found under the Admin menu.
+
+### Classes
+
+* Classes have instances of classes, which defines a time and a location.
+* Location is optional if the class is scheduled to be in a camp or a merchant; in this case, it should be left blank.
+* Inputting of date and time is crude, but may be improved later.
+* Ensure that not only must a user be a coordinator to modify someone else's class, but they are a coordinator for the tract the class belongs to.
+
 ## 2013-02-25
 
 ### Tract Coordinator
