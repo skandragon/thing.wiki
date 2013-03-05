@@ -1,6 +1,18 @@
+## 2013-03-04
+
+### Admin
+
+* Update class location options when the track changes
+* Fix a defect which allowed locations of "Yes" or "No" when there was no track assigned.
+
+### Classes
+
+* Increase allowed session count from 4 to 10
+* Send email to admin and the instructor on class creation
+
 ## 2013-03-03
 
-### Tract Coordinator
+### Track Coordinator
 
 * #34 Multiple tracks are allowed for coordinators.
 * (partial #35) Locations are limited to coordinator-allowed locations.
@@ -18,7 +30,7 @@
 
 ## 2013-03-02
 
-### Tract Coordinator
+### Track Coordinator
 
 * Times and locations can now be set on classes.
 * Multiple instances of classes are supported, each with their own time and location.
@@ -37,7 +49,7 @@
 
 ## 2013-02-25
 
-### Tract Coordinator
+### Track Coordinator
 
 * Added a track coordinator listing page, which shows relevant information about the classes which they are able to manage.
 * Tract coordinators can edit any class under their track, including marking classes as "approved."  Approved classes will soon be able to be scheduled.
