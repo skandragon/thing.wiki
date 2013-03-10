@@ -15,7 +15,7 @@
 
 ### Classes
 
-* Times and dates for instances (of classes) must be 
+* Times and dates for instances (of classes) must be within the Pennsic class date range.
 
 ### Track Coordinator
 
