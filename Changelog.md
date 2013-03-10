@@ -1,3 +1,36 @@
+## 2013-03-10
+
+### Admin
+
+* Allow administrators to override location to be in Pennsic University track space.  When this occurs, track coordinators are no longer able to edit the location or time.
+* Fix admin editing of overridden area fields.
+* When the track changes, the location options for instances change automatically as well.
+
+### Instructors
+
+* Fixed updating of contact info and available days on instructor profile.
+* Add Viscount, Viscountess, and THL to acceptable SCA titles.
+* Improve over-class-limit warning.
+* Accept a value that equates to 0.0 to mean "no fee" and disable validation of fee-related fields in that case.
+
+### Classes
+
+* Times and dates for instances (of classes) must be 
+
+### Track Coordinator
+
+* Youth Combat track added.
+* Display "special needs" on "instructor info" pop-up.
+* Change "pending scheduled" search to literally mean not scheduled, rather than "accepted but not scheduled."
+* Show instructor name near the top of the form and provide a link to make it easy to send email.
+
+### General
+
+* Update contact link.
+* Add a conflict checking script, which reports if the same location or instructor are double-booked.
+* Fix Google Analytics tracking code.
+* Fix an error where deep bookmarking would cause a server error when visiting that bookmark after logging out.  Now, it will correctly force a new log in.
+
 ## 2013-03-04
 
 ### Admin
