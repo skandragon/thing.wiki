@@ -1,3 +1,16 @@
+## 2013-03-11
+
+### Admin
+
+* #51: provide a per-track class count, including unscheduled and scheduled class counts
+
+### Track Coordinator
+
+* #36: When updating a class, remove any unneeded sessions.  The number removed is exactly the number needed to reduce the count to that of the class session count.  This has a priority:
+  * First, remove any "fully blank" instances, where start_time and location are blank.
+  * Second, remove any instances with just start_time blank.
+  * Third, remove the oldest instances.
+
 ## 2013-03-10
 
 ### Admin
