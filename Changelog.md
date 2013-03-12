@@ -10,6 +10,7 @@
   * First, remove any "fully blank" instances, where start_time and location are blank.
   * Second, remove any instances with just start_time blank.
   * Third, remove the oldest instances.
+* #29: Menu item to show conflicting classes.  All conflicts are shown to all track leads.
 
 ## 2013-03-10
 
