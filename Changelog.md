@@ -2,15 +2,15 @@
 
 ### Track Coordinator
 
-* Updated track list.
+* #52: Updated track list.
 
 ### Instructor
 
-* Some rather major refactoring of the code occurred to change the representation of an instructor profile.  This resulted in a lot of code clean up, but few visible changes.
+* #15 (partial): Some rather major refactoring of the code occurred to change the representation of an instructor profile.  This resulted in a lot of code clean up, but few visible changes.
 
 ### Admin
 
-* Added the ability to perform a complete database backup.
+* #22: Added the ability to perform a complete database backup.
 
 ## 2013-03-11
 
