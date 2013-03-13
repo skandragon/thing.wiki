@@ -1,3 +1,17 @@
+## 2013-03-13
+
+### Track Coordinator
+
+* Updated track list.
+
+### Instructor
+
+* Some rather major refactoring of the code occurred to change the representation of an instructor profile.  This resulted in a lot of code clean up, but few visible changes.
+
+### Admin
+
+* Added the ability to perform a complete database backup.
+
 ## 2013-03-11
 
 ### Admin
