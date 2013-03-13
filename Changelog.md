@@ -7,10 +7,12 @@
 ### Instructor
 
 * #15 (partial): Some rather major refactoring of the code occurred to change the representation of an instructor profile.  This resulted in a lot of code clean up, but few visible changes.
+* If email bounces, do not fail to say the class was successfully added.  Do warn that an email address needs to be updated, however.
 
 ### Admin
 
 * #22: Added the ability to perform a complete database backup.
+* #15: Complete functionality to allow searching for users by names and email.
 
 ## 2013-03-11
 
