@@ -1,3 +1,9 @@
+## 2013-03-14
+
+### Track Coordinator
+
+* On the listing page for all track classes, the scheduling information will be highlighted in red if there is a problem, or green if there is not.  If only green is shown for a given class, it is fully scheduled.  If there is any red, some bit of information is missing.
+
 ## 2013-03-13
 
 ### Track Coordinator
