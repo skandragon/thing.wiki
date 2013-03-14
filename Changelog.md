@@ -3,6 +3,7 @@
 ### Track Coordinator
 
 * On the listing page for all track classes, the scheduling information will be highlighted in red if there is a problem, or green if there is not.  If only green is shown for a given class, it is fully scheduled.  If there is any red, some bit of information is missing.
+* Periodic email with track summaries, classes which need to be scheduled, and scheduling conflicts.  What "periodic" means is yet to be determined.
 
 ## 2013-03-13
 
