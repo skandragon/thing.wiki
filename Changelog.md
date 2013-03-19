@@ -9,6 +9,7 @@
   * Total number of hours
 * Add a by-subject break down of classes and hours
 * Make many things clickable links that show the classes for this track, scheduled or not, and topic.
+* Start work on PDF output.  Currently locked to admin only.
 
 ## 2013-03-15
 
