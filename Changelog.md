@@ -1,3 +1,25 @@
+## 2013-03-18
+
+### Admin
+
+* Add more high-level database summary statistics:
+  * Total number of classes
+  * Total number of sessions
+  * Number of instructors with classes
+  * Total number of hours
+* Add a by-subject break down of classes and hours
+* Make many things clickable links that show the classes for this track, scheduled or not, and topic.
+
+## 2013-03-15
+
+### Instructors
+
+* Fixed the ability to select a title for your instructor profile.
+
+### General
+
+* Improved the "about" page.
+
 ## 2013-03-14
 
 ### Track Coordinator
