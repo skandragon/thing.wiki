@@ -1,3 +1,19 @@
+## 2013-03-22
+
+### Admin
+
+* Add ability to mark users as proofreaders.
+
+### Proofreader
+
+This is a new user role which allows limited editing of class data and marking classes as proofread.
+A proofreader may edit the class title, descriptions, select a different culture, topic, or subtopic.  If the location is in a merchant booth or private camp, the name and location can also be changed by a proofreader.
+Basically, anything that will appear in the Pennsic print-based book or on the web site for public view.
+
+Once marked as proofread, any changes to the class data that a proofreader may change will cause the class
+to be marked as not proofread.  Changes to fields like duration or other values won't cause a class to become
+non-proofread.
+
 ## 2013-03-18
 
 ### Admin
