@@ -1,3 +1,55 @@
+## 2013-04-23
+
+### General
+
+* Make PDF output print-ready by squeezing things down as much as reasonably possible.
+* Make PDF brief-mode really brief.
+* Update instances of classes earlier in hopes that it will improve change log tracking.
+
+## 2013-04-14
+
+### General
+
+* Make material and handout fee fields into floating point values, rather than integer.
+
+## 2013-04-09
+
+### Track Coordinator
+
+* Add a free/busy sheet, showing allocations per hour, across all days and locations.
+* Fix conflict check output.
+
+## 2013-04-08
+
+### Track Coordinator, Proofreader
+
+* Better support for change logs.
+
+## 2013-04-06
+
+### Proofreader
+
+* Enable multiple proofreader support.  This marks who has proofread a class, and marks it as completely proofread only when at least two different people have marked it thus.
+* Add a comments field, which allows proofreaders to communicate without changing in-line fields to have proofreader-specific meaning.
+
+## 2013-04-01
+
+### Track Coordinator
+
+* Allow selecting a day, and getting a PDF for all track locations, which are intended to be used as "tent cards" to show today's classes at that location.
+
+## 2013-03-28
+
+### General
+
+* Add Markdown processing to class titles and descriptions.  This satisfies a request from the proofreaders who wanted to put non-English words in *italics* and they also get **bold** for free.
+
+## 2013-03-24
+
+### General
+
+* Produce HTML, CSV, Excel, and PDF output for the entire schedule.
+
 ## 2013-03-22
 
 ### Admin
