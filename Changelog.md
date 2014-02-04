@@ -1,3 +1,14 @@
+## 2014-02-01
+### General
+
+* Classes may be cloned from previous years.
+* All data is reset for 2014 (aka Pennsic 43).
+* Start to normalize where configuration-like data is stored.
+
+### Admin
+
+* Make it possible to filter users by roles, so changing track leads from one year to another is easier.
+
 ## 2013-04-23
 
 ### General
