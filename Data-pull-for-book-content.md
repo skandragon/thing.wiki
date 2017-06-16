@@ -2,7 +2,7 @@ Each year, for Pennsic, we pull various bits of data for the book, and for archi
 
 ### Make a snapshot of the SQL data:
 
-    $ pg_dump thing_production | bzip2 -9 > thing_production-YYYYMMDD.bz2```
+    $ pg_dump thing_production | bzip2 -9 > thing_production-YYYYMMDD.bz2
 
 ### Load this into a development machine:
 
